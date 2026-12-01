@@ -38,25 +38,19 @@ const products = {
         {
             name: "Paris Classic",
             price: "Rp 399.000",
-            image: "reference/1.jpg",
+            image: "reference/cewe 1.jpg",
             description:
                 "Gaya klasik yang terinspirasi dari street fashion Eropa."
         },
 
-        {
-            name: "Violet",
-            price: "Rp 599.000",
-            image: "reference/3.jpg",
-            description:
-                "Outerwear dengan siluet klasik yang cocok digunakan untuk tampilan formal maupun casual."
-        },
+    
 
         {
-            name: "Milan Dress",
+            name: "Milan legging",
             price: "Rp 429.000",
-            image: "reference/5.jpg",
+            image: "reference/cewe 2.jpg",
             description:
-                "Gaun ala Gothic yang simpel namun memberikan tampilan yang elegan."
+                "Celana olahraga yang lentur dan kuat, cocok untuk berolahraga berat maupun santai"
         }
 
     ],
